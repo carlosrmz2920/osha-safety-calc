@@ -1,0 +1,33 @@
+{
+  "name": "osha-safety-calc",
+  "version": "1.0.0",
+  "description": "OSHA safety calculations: TRIR, DART, ladder 4-to-1 setup and noise dose/TWA. Zero dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "osha",
+    "trir",
+    "dart",
+    "incident rate",
+    "ladder safety",
+    "noise exposure",
+    "twa",
+    "ehs",
+    "workplace safety"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/carlosrmz2920/osha-safety-calc.git"
+  },
+  "homepage": "https://dailysafetymoment.com/tools"
+}
